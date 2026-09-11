@@ -112,7 +112,7 @@ INSERT INTO extracted_fields
     confidence_score,
     bounding_box,
     detected,
-    manually_corrected,
+    is_manually_corrected,
     officer_remarks
 )
 VALUES

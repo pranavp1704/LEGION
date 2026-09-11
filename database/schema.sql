@@ -42,6 +42,7 @@ CREATE TABLE IF NOT EXISTS lots (
     lot_number VARCHAR(100) NOT NULL,
     product_name VARCHAR(255),
     suggested_category VARCHAR(100),
+    product_category VARCHAR(100),
     confirmed_category VARCHAR(100),
     category_confirmed_by_officer BOOLEAN DEFAULT FALSE,
     category_confirmed_officer_id INT,
