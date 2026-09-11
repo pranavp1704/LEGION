@@ -1,0 +1,47 @@
+const samples = [
+   { sampleId: 1, mrp: "₹120", netQuantity: "5 kg" },
+{ sampleId: 2, mrp: "₹120", netQuantity: "5 kg" },
+{ sampleId: 3, mrp: "₹120", netQuantity: "5 kg" },
+{ sampleId: 4, mrp: "₹120", netQuantity: "5 kg" },
+{ sampleId: 5, mrp: "", netQuantity: "5 kg" },
+{ sampleId: 6, mrp: "₹120", netQuantity: "5 kg" },
+{ sampleId: 7, mrp: "₹120", netQuantity: "5 kg" },
+{ sampleId: 8, mrp: "₹120", netQuantity: "5 kg" },
+{ sampleId: 9, mrp: "₹120", netQuantity: "5 kg" },
+{ sampleId: 10, mrp: "₹120", netQuantity: "5 kg" },
+    { sampleId: 11, mrp: "₹120" },
+    { sampleId: 12, mrp: "₹120" },
+    { sampleId: 13, mrp: "₹120" },
+    { sampleId: 14, mrp: "₹120" },
+    { sampleId: 15, mrp: "₹120" },
+    { sampleId: 16, mrp: "₹120" },
+    { sampleId: 17, mrp: "₹120" },
+    { sampleId: 18, mrp: "₹120" },
+    { sampleId: 19, mrp: "₹120" },
+    { sampleId: 20, mrp: "₹120" },
+
+    { sampleId: 21, mrp: "₹120" },
+    { sampleId: 22, mrp: "₹120" },
+    { sampleId: 23, mrp: "₹120" },
+    { sampleId: 24, mrp: "₹120" },
+    { sampleId: 25, mrp: "₹120" },
+    { sampleId: 26, mrp: "₹120" },
+    { sampleId: 27, mrp: "₹120" },
+    { sampleId: 28, mrp: "₹120" },
+    { sampleId: 29, mrp: "₹120" },
+    { sampleId: 30, mrp: "₹120" },
+
+    { sampleId: 31, mrp: "₹120" },
+    { sampleId: 32, mrp: "₹120" },
+    { sampleId: 33, mrp: "₹120" },
+    { sampleId: 34, mrp: "₹120" },
+    { sampleId: 35, mrp: "₹120" },
+    { sampleId: 36, mrp: "₹120" },
+    { sampleId: 37, mrp: "₹120" },
+
+    { sampleId: 38, mrp: "₹125" },
+    { sampleId: 39, mrp: "₹125" },
+    { sampleId: 40, mrp: "₹125" }
+];
+
+module.exports = samples;
