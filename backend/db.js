@@ -8,5 +8,5 @@ const db = mysql.createPool({
     database: process.env.DB_NAME,
     port: process.env.DB_PORT
 });
-
+db.query("SELECT DATABASE() AS db").then(([rows]) => console.log("NODE DATABASE:", rows[0].db)).catch(err => console.log("DB CHECK ERROR:", err.message));
 module.exports = db;
